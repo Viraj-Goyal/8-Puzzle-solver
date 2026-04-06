@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>8 Puzzle Solver (A*)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>8 Puzzle Solver</h1>
+
+    <div id="board"></div>
+
+    <div class="buttons">
+      <button onclick="shuffle()">Shuffle</button>
+      <button onclick="solve()">Solve</button>
+      <button onclick="resetBoard()">Reset</button>
+    </div>
+
+    <div id="info">
+      <p><b>Algorithm:</b> A*</p>
+      <p><b>Heuristic:</b> Manhattan Distance</p>
+      <p id="steps"></p>
+      <p id="time"></p>
+      <p id="status"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
